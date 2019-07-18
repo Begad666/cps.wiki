@@ -1,7 +1,11 @@
-#PlaceHolders
-%online% = Online Players, can be used in MOTD and HoverMessage
-%max% = Max Players, can be used in MOTD and HoverMessage
-#Help Section
+## PlaceHolders
+***
+
+1. %online% = Online Players, can be used in MOTD and HoverMessage
+2. %max% = Max Players, can be used in MOTD and HoverMessage
+## Help Section
+***
+
 When updating to newer versions of the config , You can type /cps renew
 When renewing, don't change config-version to the latest version because the plugin will not detect the missing entries (but on this version this is required)
 The Config manager searchs for config-version if it was found will check it
