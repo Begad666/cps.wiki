@@ -4,6 +4,7 @@ Config File
 
 * This is the default config file
 * Which we will discuss it in different pages
+* In this page we will discuss the first three settings (which are not any group)
 <pre><code>#Config Version
 config-version: 'v5'
 #Enable or disable the update checker
@@ -73,3 +74,6 @@ multiproxy:
 #The User Password
   password: ''
 #for help check out https://github.com/Begad666/cps/wiki/</code></pre>
+* The Config Version: DON'T CHANGE
+* Update Checker Enabled: Enables the updates by putting the value true or disables it by false
+* Password: This Password is used to enable and disable plugin features (like /ping , custom protocol settings)
