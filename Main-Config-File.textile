@@ -6,7 +6,7 @@ Config File
 * Which we will discuss it in different pages
 * In this page we will discuss the first three settings (which are not any group)
 <pre><code>#Config Version
-config-version: 'v5'
+config-version: 'v6'
 #Enable or disable the update checker
 update-checker-enabled: true
 #Password For Disabling and enabling
