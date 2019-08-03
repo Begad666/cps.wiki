@@ -76,4 +76,4 @@ multiproxy:
 #for help check out https://github.com/Begad666/cps/wiki/</code></pre>
 * The Config Version: DON'T CHANGE
 * Update Checker Enabled: Enables the updates by putting the value true or disables it by false
-* Password: This Password is used to enable and disable plugin features (like /ping , custom protocol settings)
+* Password: This Password is used to enable and disable plugin features (like /ping , custom protocol settings) and pushing to MySQL server
