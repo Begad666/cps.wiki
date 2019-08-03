@@ -72,4 +72,4 @@ multiproxy:
   user: 'root'
 #The User Password
   password: ''
-#for help check out https://github.com/Begad666/cps/wiki/Help</code></pre>
+#for help check out https://github.com/Begad666/cps/wiki/</code></pre>
