@@ -61,6 +61,8 @@ maintenancesettings:
 multiproxy:
 #Enable MultiProxy Support?
  enable: false
+#ID of the Group
+ groupid: '1'
 #If Enabled, What are the connection settings for the database (Currently MySQL is Supported)
  connectionsettings:
 #Where the database are hosted
@@ -71,8 +73,6 @@ multiproxy:
   database: 'minecraft'
 #The User of the Database
   user: 'root'
-#The User Password
-  password: ''
 #for help check out https://github.com/Begad666/cps/wiki/</code></pre>
 * The Config Version: DON'T CHANGE
 * Update Checker Enabled: Enables the updates by putting the value true or disables it by false
