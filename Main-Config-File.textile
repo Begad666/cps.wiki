@@ -59,11 +59,15 @@ maintenancesettings:
  - 'staff2'
 #MultiProxy Support
 multiproxy:
-#Enable MultiProxy Support?
+#Enable MultiProxy Support
  enable: false
 #ID of the Group
  groupid: '1'
-#If Enabled, What are the connection settings for the database (Currently MySQL is Supported)
+#Is Auto Pull Enabled
+ autopull: false
+#The time beetwen every pull in minutes
+ autopulltime: 5
+#The connection settings for the database (Currently MySQL is Supported)
  connectionsettings:
 #Where the database are hosted
   host: 'localhost'
@@ -73,7 +77,9 @@ multiproxy:
   database: 'minecraft'
 #The User of the Database
   user: 'root'
-#for help check out https://github.com/Begad666/cps/wiki/</code></pre>
+#The User Password
+  password: ''
+#for help check out https://github.com/Begad666/cps/wiki/</pre>
 * The Config Version: DON'T CHANGE
 * Update Checker Enabled: Enables the updates by putting the value true or disables it by false
 * Password: This Password is used to enable and disable plugin features (like /ping , custom protocol settings) and pushing to MySQL server
